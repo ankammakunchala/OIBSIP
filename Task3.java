@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class OasisTask2 {
+public class OasisTask3{
     private static String userid;
     private static String password;
 
@@ -104,3 +104,4 @@ public class OasisTask2 {
         S.close();
     }
 }
+
